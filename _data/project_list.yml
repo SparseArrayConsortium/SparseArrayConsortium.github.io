@@ -1,9 +1,3 @@
-finch-tensor:
-  name: Finch Tensor
-  link: https://finch-tensor.org
-  logo: /assets/project-logos/finch-tensor.png
-  description: Sparse and structured tensor programming.
-  extra: "&nbsp;"
 binsparse:
   name: Binsparse
   link: https://binsparse.org
@@ -21,4 +15,10 @@ sparse-array-programming-suite:
   link: https://sparsearrayprogrammingsuite.github.io
   logo: /assets/project-logos/sparse-array-programming-suite.svg
   description: Application benchmarks for sparse array programming systems.
+  extra: "&nbsp;"
+finch-tensor:
+  name: Finch Tensor
+  link: https://finch-tensor.org
+  logo: /assets/project-logos/finch-tensor.png
+  description: Sparse and structured tensor programming.
   extra: "&nbsp;"
