@@ -55,6 +55,19 @@ nav_item_three_link:
 nav_button: GitHub
 nav_button_link: https://github.com/SparseArrayConsortium
 
+# Collections
+collections:
+  people:
+    output: true
+    permalink: /people/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: people
+    values:
+      layout: person
+
 # Build settings
 theme: minima
 plugins:

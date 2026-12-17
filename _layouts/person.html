@@ -1,0 +1,32 @@
+---
+layout: default
+---
+
+<div class="header-bg">
+  <div class="container-full">
+    <div class="header">
+      {% include nav.html %}
+    </div>
+  </div>
+</div>
+
+<div class="container grid-xl">
+  <div class="columns my-8">
+    <div class="column col-6 col-md-8 col-sm-12 col-mx-auto">
+      <div class="card">
+        <div class="card-body text-center my-4">
+          <img class="person-photo mb-4" src="{{ page.photo | relative_url }}" alt="Headshot of {{ page.name }}">
+          <h3 class="text-bold mb-1">{{ page.name }}</h3>
+          <p class="mb-1">{{ page.position }}</p>
+          <p class="text-secondary mb-2">{{ page.affiliation }}</p>
+          <p class="text-small mb-2">{{ page.role }}, Sparse Array Consortium</p>
+          {% if page.website %}
+          <p class="mb-0"><a href="{{ page.website }}" target="_blank">{{ page.website | remove: "https://" }}</a></p>
+          {% endif %}
+          {{ content }}
+        </div>
+      </div>
+      <p class="text-center"><a href="{{ '/#people' | relative_url }}">&larr; All people</a></p>
+    </div>
+  </div>
+</div>
