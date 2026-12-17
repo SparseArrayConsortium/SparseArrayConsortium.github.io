@@ -37,6 +37,19 @@ title: Home
             <h4 id="people">People</h4>
             <p class="text-secondary">The consortium brings together researchers and builders working on sparse array programming systems and standards.</p>
           </div>
+          {% for person in site.data.people %}
+          <div class="column col-3 col-md-6 col-sm-12{% if forloop.first %} col-ml-auto{% endif %}{% if forloop.last %} col-mr-auto{% endif %}">
+            <div class="card">
+              <div class="card-body text-center my-2">
+                <h6 class="text-bold mb-1">{{ person.name }}</h6>
+                <p class="text-secondary text-small m-0">{{ person.role }}</p>
+              </div>
+            </div>
+          </div>
+          {% endfor %}
+          <div class="column col-12 text-center mt-2">
+            <p class="text-secondary text-small">Steering committee TBA.</p>
+          </div>
         </div>
       </div>
     </div>
